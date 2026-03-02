@@ -204,3 +204,22 @@ Tabs.Main2:AddButton({
         loadstring(game:HttpGet("https://raw.githubusercontent.com/meobeo8/a/a/a"))()
     end
 })
+Tabs.Main2:AddButton({
+    Title="BLUE X",
+    Callback=function()
+        _G.AutoTranslate = true
+_G.SaveConfig = true
+loadstring(game:HttpGet("https://raw.githubusercontent.com/Dev-BlueX/BlueX-Hub/refs/heads/main/Main.lua"))()
+    end
+})
+Tabs.Main2:AddButton({
+    Title="SOLIX HUB",
+    Callback=function()
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/meobeo8/a/a/a"))()
+    end
+})
+Tabs.Main2:AddButton({
+    Title="HACK GARDEN HORIZONS HUB",
+    Callback=function()
+       loadstring(game:HttpGet("https://raw.githubusercontent.com/gumanba/Scripts/main/GardenHorizons"))()
+    end
